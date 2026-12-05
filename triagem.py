@@ -174,4 +174,4 @@ if __name__ == "__main__":
         diastolica=76,
     )
 
-# Trabalho incrivel realizado por Yuri, Bernardo e Guilherme Maia
+# Trabalho incrivel realizado por Yuri, Bernardo e Guilherme Maia.
